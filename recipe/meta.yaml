@@ -1,5 +1,5 @@
 {% set name = "roboticstoolbox-python" %}
-{% set version = "1.5.0" %}
+{% set version = "1.6.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: f61dae7fe6ab5cc17b8b9820c4ab43a24524d0a47369e05dea40534be459a19d
+  sha256: f657dd48328a8f36bd15d1a06611c61c1af5919d04073794e4190f9e7aa02462
 build:
   number: 0
   script: {{ PYTHON }} -m pip install . -vv
